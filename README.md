@@ -1,8 +1,11 @@
 # OpenTDBpy
+
 An API wrapper for interacting with the OpenTDB API.
 
 # Introduction
-In order to being working with this API, you must create a client.
+
+To begin using this library, create a new OpenTDB client.
+
 ```
 import opentdbpy
 
@@ -10,12 +13,16 @@ client = opentdbpy.Client()
 ```
 
 # Functionality
+
 There are two main components when working with the client.
+
 ```
 client.get_categories()
 client.get_category()
 ```
+
 or
+
 ```
 client.get_questions()
 ```
@@ -42,6 +49,7 @@ The *category* takes either an integer or a string, you can pass in the category
 The *type* takes a string, which determines the question type.
 
 # Tokens
+
 In OpenTDB, tokens are used to filter out questions you have already pulled.
 
 If you wish to use a token, you can either manually create one and pass it into `Client`. Or, you can use `client.get_token()` to create a new one.
